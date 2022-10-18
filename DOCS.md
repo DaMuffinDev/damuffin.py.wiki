@@ -28,11 +28,21 @@ import damuffin.net as net
 # Get Network Data
 netdata = net.Network()
 
+# Get Public IP [Requires Internet Connection]
+# Net gets the IP Address from 3 different sources if they are 
+# not all the same, then netdata.suspected_vpn is set to True.
+    # 1: bash: 'curl ifconfig.me'
+    # 2: ipify: 'request.get(<ipify>)'
+    # 3: seeip: 'request.get(<seeip>)'
+public_ips = netdata.public_ips
+
+if public_ips != {}: # Not Connected
+    if netdata.suspected_vpn:
+         print("A VPN Is Enabled!"); return
+    print("Unable to detect a VPN.")
+
 # Get Private IP
 private_ip = netdata.private_ip
 if private_ip == netdata.NOT_CONNECTED:
-&emsp;print("Unable to get an accurate Private IP.")
-
-# Convert Network Data to a JSON File
-netdata.to_json(filename="network.json", dir="./")
+    print("Unable to get an accurate Private IP.")
 ```
