@@ -28,12 +28,14 @@ import damuffin.net as net
 # Get Network Data
 netdata = net.Network()
 
+# Net gets the Public IP Address from 3 different sources. If they are 
+# not all the same, then suspected_vpn is set to True.
+# Sources:
+    # 1 - bash: 'curl ifconfig.me'
+    # 2 - ipify: 'request.get(<ipify>)'
+    # 3 - seeip: 'request.get(<seeip>)'
+
 # Get Public IP [Requires Internet Connection]
-# Net gets the IP Address from 3 different sources if they are 
-# not all the same, then netdata.suspected_vpn is set to True.
-    # 1: bash: 'curl ifconfig.me'
-    # 2: ipify: 'request.get(<ipify>)'
-    # 3: seeip: 'request.get(<seeip>)'
 public_ips = netdata.public_ips
 
 if public_ips != {}: # Not Connected
