@@ -31,7 +31,7 @@ netdata = net.Network()
 # Get Private IP
 private_ip = netdata.private_ip
 if private_ip == netdata.NOT_CONNECTED:
-    print("Unable to get an accurate Private IP.")
+\t print("Unable to get an accurate Private IP.")
 
 # Convert Network Data to a JSON File
 netdata.to_json(filename="network.json", dir="./")
