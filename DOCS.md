@@ -5,3 +5,14 @@
 ├── 📄 - net.py <br>
 ├── 📄 - sysinfo.py <br>
 └── 📄 - hector.py <br>
+
+### 🌐 ``net.py``
+The net module is used for collecting network data.
+Some examples of network data you can collected:
+* Public IPv4 Address
+* IPv4 Addresses
+* IPv6 Addresses
+* Network Profiles
+* Previously connected networks and their passwords.
+* Physical Address
+* Receive and Transmit Rate of the current connected Wi-Fi.
