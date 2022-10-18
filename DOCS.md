@@ -18,13 +18,14 @@ Some examples of network data you can collected:
 * Receive and Transmit Rate of the current connected Wi-Fi.
 
 #### Importing
-``` { .py }
+``` py
 from damuffin import net
 import damuffin.net as net
 ```
 
 #### Collecting network data.
-``` { .py }
+``` py
+# Get Network Data
 netdata = net.Network()
 
 # Convert Network Data to a Json File
