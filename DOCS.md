@@ -1,6 +1,6 @@
 # 📙 Learn how to use ``damuffin``
 ### 🌳 Module Tree
-📂 - damuffin
+📂 - damuffin <br>
 ├── 📄 - __init__.py
 ├── 📄 - net.py
 ├── 📄 - sysinfo.py
