@@ -25,3 +25,56 @@ info.to_json(filename='System Info.json', dir="./", pretty=True)
 # You can use any value you like to glue the hexes together.
 info.to_json(filename="System Info Hexed.json', dir="./', pretty=True, hexify=True, hex_glue=r"\")
 ```
+
+## sysinfo.System() options
+``` py
+# Names
+username # Current User
+hostname # Computers / Machines Name
+
+# Specs
+CPU # Computers Central Processing Unit
+GPU # Computers Graphics Processing Unit
+RAM # Computer RAM Count
+
+# OS
+os_name # Name of Operating System
+os_version # Version of Operating System
+os_manufacturer # Manufacturer of the Operating System
+os_configuration # Configuration of the Operating System
+os_built_type # Build Type of the Operating System
+
+# Product Details
+registered_owner # Computer Owners Email
+product_id # Id of the Computer
+orginal_install_date # Date of installation
+
+# System
+system_boot_time # How long it takes the System to Boot Up
+system_manufacturer # Computer Manufacturer
+system_model # System Model
+
+# BIOS & Important System Directories
+bios_version # Version of the Computer's BIOS
+windows_directory # Directory to the base Windows Folder
+system_directory # Directory to System32
+boot_device # Boot Path
+
+# Time & Language
+system_locale # System Language
+input_locale # User Inputed Language
+time_zome # Computers set Time Zone
+
+# Memory
+total_physical_memory # Total Computer Memory
+available_physical_memory # Amount of the currently Available Memory
+virtual_memory_max_size # Max Capacity of Virtual Memory
+virtual_memory_available # Currently Available Virtual Memory
+virual_memory_in_use # Current Amount of Virtual Memory In Use
+
+# Misc
+page_file_location
+domain
+logon_server
+
+```
