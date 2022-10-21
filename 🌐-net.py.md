@@ -1,4 +1,4 @@
-### About
+## About
 The net module is used for collecting network data.
 Some examples of network data you can collected:
 * Public IPv4 Address
@@ -9,13 +9,13 @@ Some examples of network data you can collected:
 * Physical Address
 * Receive and Transmit Rate of the current connected Wi-Fi.
 
-#### Importing
+## Importing
 ``` py
 from damuffin import net
 import damuffin.net as net
 ```
 
-#### Collecting network data.
+## Collecting network data.
 ``` py
 # Get Network Data
 netdata = net.Network()
