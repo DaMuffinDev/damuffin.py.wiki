@@ -23,7 +23,7 @@ info.to_json(filename='System Info.json', dir="./", pretty=True)
 # to is hexed. Hex Glue is what connects the hex values together.
 # In this case each hex value is separated with one backslash.
 # You can use any value you like to glue the hexes together.
-info.to_json(filename="System Info Hexed.json', dir="./", pretty=True, hexify=True, hex_glue=r"\")
+info.to_json(filename="System Info Hexed.json", dir="./", pretty=True, hexify=True, hex_glue=r"\")
 ```
 
 ## sysinfo.System() options
