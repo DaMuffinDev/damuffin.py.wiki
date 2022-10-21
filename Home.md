@@ -6,7 +6,6 @@ malware creation.
 
 ### 🌳 Module Tree
 📂 - damuffin <br>
-├── 📄 - __init__.py <br>
 ├── 📄 - sysinfo.py <br>
 ├── 📄 - net.py <br>
 ├── 📄 - browser.py <br>
