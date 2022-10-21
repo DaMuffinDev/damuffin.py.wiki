@@ -38,7 +38,7 @@ netdata = net.Network()
 # Get Public IP [Requires Internet Connection]
 public_ips = netdata.public_ips
 
-if public_ips != {}: # Not Connected
+if netdata.connected:
     if netdata.suspected_vpn:
          print("A VPN Is Enabled!"); return
     print("Unable to detect a VPN.")
