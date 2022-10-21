@@ -1,4 +1,4 @@
-### 🌐 ``net.py``
+### About
 The net module is used for collecting network data.
 Some examples of network data you can collected:
 * Public IPv4 Address
